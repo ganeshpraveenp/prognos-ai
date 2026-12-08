@@ -1,5 +1,6 @@
-# prognos-ai
+# PROGNOS AI: Project Structure
 
+```
 prognos-ai/
 ├── README.md
 ├── requirements.txt
@@ -98,9 +99,9 @@ prognos-ai/
 │
 ├── notebooks/                      # EDA and quick experiments only
 │   ├── 01_diabetes_eda.ipynb
-│   ├── 01_diabetes_baseline_shap.ipynb
-│   ├── 02_chd_eda.ipynb
-│   └── 03_xray_eda.ipynb
+│   ├── 02_diabetes_baseline_shap.ipynb
+│   ├── 03_chd_eda.ipynb
+│   └── 04_xray_eda.ipynb
 │
 ├── tests/
 │   ├── test_no_leakage.py          # train/test never overlap
@@ -113,8 +114,9 @@ prognos-ai/
 │
 ├── results/                        # mostly git-ignored
 │   ├── models/                     # .pt, .pkl (ignored)
-│   ├── metrics/                    # json per branch (commit these)
+│   ├── metrics/                    # json per branch (committed)
 │   └── figures/                    # confusion matrices, SHAP plots, Grad-CAM
 │
 ├── sample_data/                    # one demo patient (JSON) + 1 sample X-ray
 └── docs/                           # diagrams, report, slides
+```
