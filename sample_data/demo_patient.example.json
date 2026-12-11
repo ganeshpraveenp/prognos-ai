@@ -1,0 +1,9 @@
+﻿{
+  "notice": "Fictional example only. Not real patient data.",
+  "patient_id": "DEMO001",
+  "age": 45,
+  "sex": "not_specified",
+  "diabetes": {},
+  "chd": {},
+  "pneumonia": {}
+}
